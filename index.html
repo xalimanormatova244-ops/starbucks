@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./tailwind.config.js">
+    <title>practice</title>
+</head>
+
+<body>
+    <div class="bg-[#121517]">
+        <header>
+            <div class="container mx-auto w-[90%] max-w-[100%]">
+                <div class="navbar bg-base-100 shadow-sm mt-[50px]">
+                    <div class="navbar-start ">
+                        <div class="dropdown">
+                            <div tabindex="0" role="button" class="btn btn-ghost md:hidden ">
+                                <img src="./img/Group 94.png" alt="">
+                            </div>
+                            <ul tabindex="-1"
+                                class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                                <li><a>Home</a></li>
+                                <li>
+                                    <a>Parent</a>
+                                    <ul class="p-2">
+                                        <li><a>Submenu 1</a></li>
+                                        <li><a>Submenu 2</a></li>
+                                    </ul>
+                                </li>
+                                <li><a>Item 3</a></li>
+                            </ul>
+                        </div>
+                        <a class="btn btn-ghost text-xl"><img src="./img/StarBucks.png" alt=""></a>
+                    </div>
+                    <div class="navbar-center hidden md:flex ">
+                        <ul class="menu menu-horizontal px-1 gap-[30px]">
+                            <li><a>Home</a></li>
+                            <li>
+                                <details>
+                                    <summary>Select</summary>
+                                    <ul class="p-2 bg-base-100 w-40 z-1">
+                                        <li><a>Submenu 1</a></li>
+                                        <li><a>Submenu 2</a></li>
+                                    </ul>
+                                </details>
+                            </li>
+                            <li><a>Shop</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section>
+            <div class="container mx-auto w-[90%] max-w-[100%]">
+                <div class="contain">
+                    <div class="hero min-h-screen">
+                        <div class="hero-content flex-col lg:flex-row-reverse">
+                            <img width="800px" class="max-w-sm rounded-lg " src="./img/Group 95.png" alt="">
+                            <div>
+                                <h1 class="text-[48px]  font-extrabold md:text-[80px] text-white">New Cafe <br> by <span
+                                        class="font-extrabold text-[48px] text-[#237249] md:text-[80px]">
+                                        StarBucks</span> </h1>
+                                <p class="py-6 font-normal text-[20px] text-[#3db469]">
+                                    Have time to buy the most harmonious drinks in the
+                                    new Starbucks coffee and don't forget about the discount!
+                                </p>
+                                <button
+                                    class="btn btn-success w-[220px] font-semibold text-[16px] text-white  bg-[#237249] rounded-[55px] border-none md:w-[330px] md:p-[20px]">Select
+                                    a coffee </button>
+                                <button
+                                    class="btn btn-outline btn-success w-[110px] font-semibold text-[16px] text-[#237249]  bg-transparent rounded-[55px] border-[#237249] md:w-[168px]">More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stats shadow md:mt-[-30px]  mt-[30px] ">
+                        <div class="stat place-items-center">
+                            <div class="stat-value font-[200px] md:text-[69px] text-white">9k <span class="">+</span>
+                            </div>
+                            <div class="stat-desc md:text-[20px]  text-white"> Premium <br> Users</div>
+                        </div>
+
+                        <div class="stat place-items-center">
+                            <div class="stat-value text-secondary  font-[200px] md:text-[69px]">2k <span
+                                    class="">+</span>
+                            </div>
+                            <div class="stat-desc text-secondary md:text-[20px]">Happy <br> Customer</div>
+                        </div>
+
+                        <div class="stat place-items-center">
+                            <div class="stat-value  font-[200px] md:text-[69px]  text-white">28+</div>
+                            <div class="stat-desc md:text-[20px]  text-white">Awards <br> Winning</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class=" bg-white shadow-sm flex  md:w-[800px] rounded-[50px] m-auto mt-[100px] flex-col-reverse w-[400px] md:flex md:flex-row-reverse ">
+                    <div class="card">
+                        <figure class="px-10 pt-10">
+                            <img width="130px" src="./img/21 1.png" alt="">
+                        </figure>
+                        <div class="card-body items-center text-center">
+                            <h2 class="card-title font-medium text-[19px]">Tasty</h2>
+                            <p class="font-[400px] text-[12px]"> We have the most <br> delicious coffee</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <figure class="px-10 pt-10">
+                            <img width="170px" src="./img/30 1.png" alt="">
+                        </figure>
+                        <div class="card-body items-center text-center">
+                            <h2 class="card-title">Available</h2>
+                            <p>Cafe will serveat the <br> most pleasant prices
+                            </p>
+
+                        </div>
+                    </div>
+
+                    <div class="card ">
+                        <figure class="px-10 pt-10">
+                            <img width="225px" src="./img/10 1.png" alt="">
+                        </figure>
+                        <div class="card-body items-center text-center">
+                            <h2 class="card-title">Fast</h2>
+                            <p>Our cafe will serve <br> you quickly
+                            </p>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <div class="container mx-auto w-[90%] max-w-[100%]">
+                <div class="hero min-h-screen mt-[75px]">
+                    <div class="hero-content flex-col lg:flex-row">
+                        <img src="./img/Group 97.png" alt="">
+                        <div class="text-left flex flex-col">
+                            <h1 class="font-extrabold text-[48px] text-white">We make <br> <span
+                                    class="text-[#237249]">delicious</span></h1>
+                            <p class="py-6 text-white">
+                                Only in 2021 we have made more than 100,000 orders for you, your loved <br> br ones, all
+                                of you, and in 2022 we are ready br to destroy br <br> the market
+                            </p>
+                            <img width="355px" src="./img/Group 30.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container mx-auto w-[90%] max-w-[100%]">
+                <div class="flex flex-col-reverse md:flex-col-reverse pb-[50px]">
+                    <p class="text-white flex  mt-[40px]">
+                        Only in 2021 we have made more than 100,000 <br> orders for you, your loved ones, all of you,
+                        and in <br> 2022 we are ready to destroy the market
+                    </p>
+                    <h1 class="font-extrabold text-[54px] md:text-[80px] text-white">Our New <br><span
+                            class="text-[#237249]">Events</span> </h1>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-6 gap-4 max-w-6xl w-full">
+
+                    <div class="rounded-3xl h-48 md:col-span-3 flex flex-col justify-between p-6 bg-cover bg-center relative overflow-hidden"
+                        style="background-image: url('./img/Rectangle\ 9\ \(5\).png');">
+                        <div class="absolute inset-0 bg-black/50"></div>
+                        <h2 class="text-xl font-bold uppercase relative z-10  text-zinc-300">Two Coffee<br>for 1 Price
+                        </h2>
+                        <button
+                            class="bg-emerald-500 w-24 py-2 rounded-full font-medium text-sm relative z-10">More</button>
+                    </div>
+
+                    <div class="rounded-3xl h-48 md:col-span-3 flex flex-col justify-between p-6 bg-cover bg-center relative overflow-hidden"
+                        style="background-image: url('./img/Rectangle\ 9\ \(5\).png');">
+                        <div class="absolute inset-0 bg-black/50"></div>
+                        <h2 class="text-xl font-bold uppercase relative z-10 text-zinc-300">Kitchen<br>Tour</h2>
+                        <button
+                            class="bg-emerald-500 w-24 py-2 rounded-full font-medium text-sm relative z-10">More</button>
+                    </div>
+
+                    <div class="rounded-3xl h-48 md:col-span-2 flex flex-col justify-between p-6 bg-cover bg-center relative overflow-hidden"
+                        style="background-image: url('./img/Rectangle\ 10.png');">
+                        <div class="absolute inset-0 bg-black/50"></div>
+                        <h2 class="text-lg font-bold uppercase relative z-10  text-zinc-300 ">Free Coffee<br>for 3
+                            Coffee</h2>
+                        <button
+                            class="bg-emerald-500 w-24 py-2 rounded-full font-medium text-sm relative z-10">More</button>
+                    </div>
+
+                    <div class="rounded-3xl h-48 md:col-span-2 flex flex-col justify-between p-6 bg-cover bg-center relative overflow-hidden"
+                        style="background-image: url('./img/Rectangle\ 11.png');">
+                        <div class="absolute inset-0 bg-black/50"></div>
+                        <h2 class="text-lg font-bold uppercase relative z-10  text-zinc-300 ">Our<br>Instagram</h2>
+                        <button
+                            class="bg-emerald-500 w-24 py-2 rounded-full font-medium text-sm relative z-10">More</button>
+                    </div>
+
+                    <div class="rounded-3xl h-48 md:col-span-2 flex flex-col justify-between p-6 bg-cover bg-center relative overflow-hidden"
+                        style="background-image: url('./img/Rectangle\ 12\ \(1\).png');">
+                        <div class="absolute inset-0 bg-black/50"></div>
+                        <h2 class="text-lg font-bold uppercase relative z-10 text-zinc-300 ">Where are you<br>choose us?
+                        </h2>
+                        <button
+                            class="bg-emerald-500 w-24 py-2 rounded-full font-medium text-sm relative z-10">More</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container mx-auto w-[90%] max-w-[100%]">
+                <div class="hero min-h-screen">
+                    <div class="hero-content flex-col lg:flex-row-reverse">
+                        <img src="./img/Group 53.png" alt="">
+                        <div>
+                            <h1 class="text-[48px] md:text-[80px] font-extrabold text-white">Our <br>
+                                <span class="text-[#237249]">Contacts</span>
+                            </h1>
+                            <p class="py-6 text-white">
+                                Have time to buy the most harmonious drinks in the new Starbucks coffee and don't forget
+                                about the discount!
+                            </p>
+                            <button class="btn bg-transparent border-none shadow-none text-white "><img
+                                    src="./img/Mask group (1).png" alt="">@supercoffee</button>
+                            <button class="btn bg-transparent border-none shadow-none text-white "><img
+                                    src="./img/Group 88 (1).png" alt="">+7-999-999-99-99</button>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
+            <nav>
+                <h6 class="footer-title">Services</h6>
+                <a class="link link-hover">Branding</a>
+                <a class="link link-hover">Design</a>
+                <a class="link link-hover">Marketing</a>
+                <a class="link link-hover">Advertisement</a>
+            </nav>
+            <nav>
+                <h6 class="footer-title">Company</h6>
+                <a class="link link-hover">About us</a>
+                <a class="link link-hover">Contact</a>
+                <a class="link link-hover">Jobs</a>
+                <a class="link link-hover">Press kit</a>
+            </nav>
+            <nav>
+                <h6 class="footer-title">Legal</h6>
+                <a class="link link-hover">Terms of use</a>
+                <a class="link link-hover">Privacy policy</a>
+                <a class="link link-hover">Cookie policy</a>
+            </nav>
+        </footer>
+
+
+    </div>
+</body>
+
+</html>
